@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lasta Multimedia | Portfolio Kreatif</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo-container">
+                <img src="image_0.png" alt="Lasta Multimedia Logo" class="nav-logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#services">Layanan & Paket</a></li>
+                <li><a href="#portfolio">Portofolio</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Visualisasikan Ide Anda Bersama Kami</h2>
+            <p>Partner Terpercaya untuk Fotografi, Live Streaming, dan Videografi Sinematik.</p>
+            <a href="https://wa.me/6281234567890?text=Halo%20Lasta%20Multimedia,%20saya%20tertarik%20dengan%20jasa%20Anda" target="_blank" class="btn-primary">
+                <i class="fab fa-whatsapp"></i> Konsultasi Gratis
+            </a>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Layanan & Paket Unggulan</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <i class="fas fa-camera-retro"></i>
+                    <h3>Jasa Fotografi</h3>
+                    <p>Wedding, Pre-wedding, Event & Produk dengan hasil profesional.</p>
+                    <button class="btn-outline open-modal" data-target="modal-foto">Lihat Paket Foto</button>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-broadcast-tower"></i>
+                    <h3>Live Streaming</h3>
+                    <p>Solusi broadcast untuk Webinar, E-sport & Hybrid Event.</p>
+                    <button class="btn-outline open-modal" data-target="modal-stream">Lihat Paket Streaming</button>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-film"></i>
+                    <h3>Videografi Kreatif</h3>
+                    <p>Dokumentasi Acara, Video Profil, Iklan & Konten Kreatif.</p>
+                    <button class="btn-outline open-modal" data-target="modal-video">Lihat Paket Video</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Galeri Karya Kami</h2>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="foto">Fotografi</button>
+                <button class="filter-btn" data-filter="stream">Live Streaming</button>
+                <button class="filter-btn" data-filter="video">Video</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="foto">
+                    <div class="image-box"><img src="https://source.unsplash.com/random/800x600?wedding,couple" alt="Wedding"></div>
+                </div>
+                <div class="portfolio-item" data-category="stream">
+                    <div class="image-box"><img src="https://source.unsplash.com/random/800x600?broadcasting,setup" alt="Stream"></div>
+                </div>
+                <div class="portfolio-item" data-category="video">
+                    <div class="image-box"><img src="https://source.unsplash.com/random/800x600?filmmaking,camera" alt="Video"></div>
+                </div>
+                 <div class="portfolio-item" data-category="foto">
+                    <div class="image-box"><img src="https://source.unsplash.com/random/800x600?portrait,model" alt="Model"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Hubungi Lasta Multimedia</h2>
+            <p style="text-align: center; margin-bottom: 2rem; color: #ccc;">Siap mewujudkan project impian Anda? Hubungi kami melalui salah satu kanal di bawah.</p>
+            
+            <div class="social-buttons">
+                <a href="https://wa.me/6281234567890" target="_blank" class="social-card whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Chat WhatsApp</span>
+                </a>
+                
+                <a href="https://instagram.com/username_anda" target="_blank" class="social-card instagram">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram DM</span>
+                </a>
+
+                <a href="mailto:emailanda@gmail.com" class="social-card email">
+                    <i class="fas fa-envelope"></i>
+                    <span>Kirim Email</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Lasta Multimedia. All Rights Reserved.</p>
+    </footer>
+
+    <div id="modal-foto" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header brand-header">
+                <img src="image_0.png" alt="Lasta Logo" class="modal-logo">
+                <h2>Paket Fotografi</h2>
+            </div>
+            <div class="modal-body">
+                <div class="price-list">
+                    <h3>Paket A (Basic) - Rp 1.500.000</h3>
+                    <ul>
+                        <li>1 Fotografer Profesional</li>
+                        <li>Durasi 5 Jam Kerja</li>
+                        <li>50 Foto Edited High-Res</li>
+                        <li>Semua File Mentah via Google Drive</li>
+                    </ul>
+                </div>
+                <div class="price-list">
+                    <h3>Paket B (Premium) - Rp 3.000.000</h3>
+                    <ul>
+                        <li>2 Fotografer Profesional</li>
+                        <li>Full Day Coverage (8 Jam)</li>
+                        <li>1 Album Kolase Eksklusif</li>
+                        <li>Flashdisk & Box Kayu Custom</li>
+                    </ul>
+                </div>
+                <a href="https://wa.me/6281234567890?text=Saya%20tertarik%20dengan%20Paket%20Foto%20Lasta%20Multimedia" class="btn-primary full-width">Pesan Sekarang via WA</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-stream" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header brand-header">
+                <img src="image_0.png" alt="Lasta Logo" class="modal-logo">
+                <h2>Paket Live Streaming</h2>
+            </div>
+            <div class="modal-body">
+                <div class="price-list">
+                    <h3>Paket Webinar Basic - Rp 2.500.000</h3>
+                    <ul>
+                        <li>1 Kamera HD & Operator OBS/vMix</li>
+                        <li>Integrasi Zoom/Platform Lain</li>
+                        <li>Custom Overlay & Running Text</li>
+                        <li>Full HD Recording</li>
+                    </ul>
+                </div>
+                <div class="price-list">
+                    <h3>Paket Multi-Cam Pro - Hubungi Kami</h3>
+                    <ul>
+                        <li>Hingga 3 Kamera Sony Alpha</li>
+                        <li>Switcher & Tim Produksi Lengkap</li>
+                        <li>Sistem Audio Wireless & Lighting</li>
+                        <li>Koneksi Internet Bonding (Backup)</li>
+                    </ul>
+                </div>
+                <a href="https://wa.me/6281234567890?text=Saya%20ingin%20konsultasi%20paket%20Live%20Streaming" class="btn-primary full-width">Konsultasi Kebutuhan Streaming</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-video" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header brand-header">
+                <img src="image_0.png" alt="Lasta Logo" class="modal-logo">
+                <h2>Paket Videografi</h2>
+            </div>
+            <div class="modal-body">
+                <p>Kami menyediakan jasa produksi video end-to-end, mulai dari konsep, syuting, hingga editing sinematik.</p>
+                <br>
+                <div class="price-list">
+                    <h3>Layanan Kami Mencakup:</h3>
+                    <ul>
+                        <li>✅ Video Dokumentasi Acara (Highlight & Full)</li>
+                        <li>✅ Video Profil Perusahaan (Company Profile)</li>
+                        <li>✅ Video Iklan Produk & Konten Media Sosial</li>
+                        <li>✅ Penggunaan Drone 4K (Optional)</li>
+                    </ul>
+                </div>
+                <br>
+                <a href="https://wa.me/6281234567890?text=Saya%20tertarik%20dengan%20jasa%20Videografi" class="btn-primary full-width">Dapatkan Penawaran Harga</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
